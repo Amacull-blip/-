@@ -12,7 +12,7 @@
     },
     {
       "id": "anime-note",
-      "latest": "2.11.2"
+      "latest": "2.11.3"
     },
     {
       "id": "movie-note",
@@ -36,7 +36,7 @@
     },
     {
       "id": "nagaresu",
-      "latest": "1.12.0"
+      "latest": "1.13.0"
     }
   ]
 }
