@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "extensions": [
     {
       "id": "youtube-organizer",
@@ -12,7 +12,7 @@
     },
     {
       "id": "anime-note",
-      "latest": "2.10.0"
+      "latest": "2.11.2"
     },
     {
       "id": "movie-note",
@@ -28,7 +28,7 @@
     },
     {
       "id": "yunitheater",
-      "latest": "1.2.0"
+      "latest": "1.2.1"
     },
     {
       "id": "cowatch-support",
