@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "extensions": [
     {
       "id": "youtube-organizer",
@@ -32,6 +32,10 @@
     },
     {
       "id": "cowatch-support",
+      "latest": "1.0.0"
+    },
+    {
+      "id": "nagaresu",
       "latest": "1.0.0"
     }
   ]
