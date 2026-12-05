@@ -4,7 +4,7 @@
   "extensions": [
     {
       "id": "youtube-organizer",
-      "latest": "2.2.1"
+      "latest": "2.3.0"
     },
     {
       "id": "wordblock",
@@ -16,7 +16,7 @@
     },
     {
       "id": "movie-note",
-      "latest": "1.4.0"
+      "latest": "1.4.1"
     },
     {
       "id": "nico-watch",
@@ -37,6 +37,10 @@
     {
       "id": "nagaresu",
       "latest": "1.16.0"
+    },
+    {
+      "id": "bug-post",
+      "latest": "1.0.0"
     }
   ]
 }
