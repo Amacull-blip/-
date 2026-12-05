@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "extensions": [
     {
       "id": "youtube-organizer",
-      "latest": "2.2.0"
+      "latest": "2.2.1"
     },
     {
       "id": "wordblock",
@@ -12,7 +12,7 @@
     },
     {
       "id": "anime-note",
-      "latest": "2.11.3"
+      "latest": "2.11.4"
     },
     {
       "id": "movie-note",
@@ -28,15 +28,15 @@
     },
     {
       "id": "yunitheater",
-      "latest": "1.2.1"
+      "latest": "1.2.2"
     },
     {
       "id": "cowatch-support",
-      "latest": "1.0.0"
+      "latest": "1.1.0"
     },
     {
       "id": "nagaresu",
-      "latest": "1.15.0"
+      "latest": "1.16.0"
     }
   ]
 }
