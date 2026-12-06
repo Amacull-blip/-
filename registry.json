@@ -4,7 +4,7 @@
   "extensions": [
     {
       "id": "youtube-organizer",
-      "latest": "2.3.0"
+      "latest": "2.4.0"
     },
     {
       "id": "wordblock",
@@ -24,7 +24,7 @@
     },
     {
       "id": "gpu-dashboard",
-      "latest": "0.5.0"
+      "latest": "0.5.1"
     },
     {
       "id": "yunitheater",
