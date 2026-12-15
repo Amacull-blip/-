@@ -8,11 +8,11 @@
     },
     {
       "id": "wordblock",
-      "latest": "2.0.0"
+      "latest": "2.0.1"
     },
     {
       "id": "anime-note",
-      "latest": "2.12.0"
+      "latest": "2.12.1"
     },
     {
       "id": "movie-note",
@@ -28,7 +28,7 @@
     },
     {
       "id": "yunitheater",
-      "latest": "1.3.0"
+      "latest": "1.3.1"
     },
     {
       "id": "cowatch-support",
