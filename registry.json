@@ -1,11 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "extensions": [
-    {
-      "id": "youtube-organizer",
-      "latest": "2.5.1"
-    },
     {
       "id": "wordblock",
       "latest": "2.1.1"
@@ -20,7 +16,7 @@
     },
     {
       "id": "nico-watch",
-      "latest": "2.4.1"
+      "latest": "3.0.0"
     },
     {
       "id": "gpu-dashboard",
@@ -40,7 +36,7 @@
     },
     {
       "id": "bug-post",
-      "latest": "1.5.2"
+      "latest": "1.5.3"
     }
   ]
 }
