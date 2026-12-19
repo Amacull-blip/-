@@ -4,7 +4,7 @@
   "extensions": [
     {
       "id": "wordblock",
-      "latest": "2.1.1"
+      "latest": "2.1.2"
     },
     {
       "id": "anime-note",
@@ -16,7 +16,7 @@
     },
     {
       "id": "nico-watch",
-      "latest": "3.3.0"
+      "latest": "3.6.0"
     },
     {
       "id": "gpu-dashboard",
