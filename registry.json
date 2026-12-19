@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-19",
   "extensions": [
     {
       "id": "youtube-organizer",
@@ -40,7 +40,7 @@
     },
     {
       "id": "bug-post",
-      "latest": "1.4.0"
+      "latest": "1.5.0"
     }
   ]
 }
