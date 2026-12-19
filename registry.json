@@ -16,15 +16,11 @@
     },
     {
       "id": "nico-watch",
-      "latest": "3.0.0"
+      "latest": "3.2.0"
     },
     {
       "id": "gpu-dashboard",
       "latest": "0.6.1"
-    },
-    {
-      "id": "yunitheater",
-      "latest": "1.3.1"
     },
     {
       "id": "cowatch-support",
@@ -36,7 +32,7 @@
     },
     {
       "id": "bug-post",
-      "latest": "1.5.3"
+      "latest": "1.5.4"
     }
   ]
 }
