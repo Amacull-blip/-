@@ -4,27 +4,27 @@
   "extensions": [
     {
       "id": "youtube-organizer",
-      "latest": "2.5.0"
+      "latest": "2.5.1"
     },
     {
       "id": "wordblock",
-      "latest": "2.1.0"
+      "latest": "2.1.1"
     },
     {
       "id": "anime-note",
-      "latest": "2.12.1"
+      "latest": "2.12.2"
     },
     {
       "id": "movie-note",
-      "latest": "1.4.2"
+      "latest": "1.4.3"
     },
     {
       "id": "nico-watch",
-      "latest": "2.4.0"
+      "latest": "2.4.1"
     },
     {
       "id": "gpu-dashboard",
-      "latest": "0.6.0"
+      "latest": "0.6.1"
     },
     {
       "id": "yunitheater",
@@ -36,11 +36,11 @@
     },
     {
       "id": "nagaresu",
-      "latest": "1.19.1"
+      "latest": "1.19.2"
     },
     {
       "id": "bug-post",
-      "latest": "1.5.0"
+      "latest": "1.5.2"
     }
   ]
 }
