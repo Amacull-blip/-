@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2027-01-01",
   "extensions": [
     {
       "id": "wordblock",
-      "latest": "2.2.1"
+      "latest": "2.3.0"
     },
     {
       "id": "anime-note",
-      "latest": "2.14.2"
+      "latest": "2.15.0"
     },
     {
       "id": "movie-note",
-      "latest": "1.5.0"
+      "latest": "1.6.0"
     },
     {
       "id": "nico-watch",
-      "latest": "3.18.2"
+      "latest": "3.19.0"
     },
     {
       "id": "gpu-dashboard",
